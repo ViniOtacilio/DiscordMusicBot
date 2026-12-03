@@ -4,7 +4,7 @@ const ytdl = require ('ytdl-core');
 const streamOptions = {seek: 0, volume: 1};
 
 
-const token = 'NjM0ODEzMzgxMTMxMzcwNDk3.XaoS9Q.hHA9fk6p757QtLmxp0OLsLGpB6A';
+const token = process.env.DISCORD_TOKEN;
 bot.login(token);
 
 bot.on('ready', () => {
